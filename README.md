@@ -124,7 +124,7 @@ Through this project, the following deep learning concepts were successfully exp
 Transfer-Learning-and-Fine-Tuning-with-TensorFlow/
 │
 ├── README.md
-├── class38.ipynb
+├── A TensorFlow and Keras project demonstrating trainable and non-trainable weights, layer freezing, transfer learning, and fine-tuning using MobileNetV2 on the Cats vs Dogs image   classification dataset.ipynb                                                                                                                                                           
 └── images/
 ```
 
